@@ -26,7 +26,8 @@ fieldset{border:0;border-top:5px solid var(--acc);border-radius:14px;padding:16p
 label{border:2px solid var(--line);margin-top:8px;padding:10px 12px;border-radius:10px;cursor:pointer}label:hover,label:has(:checked){border-color:var(--acc);background:color-mix(in srgb,var(--acc) 14%,transparent)}input{accent-color:var(--acc)}
 label.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 16%,transparent)}label.no{border-color:var(--no);background:color-mix(in srgb,var(--no) 14%,transparent)}
 main>button:not(:first-child),.result button{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
-.result{background:var(--card);border-radius:18px;padding:22px;text-align:center;margin-bottom:16px;box-shadow:0 8px 22px #0003}.score{font-size:2.6rem;margin:0}button:disabled{opacity:.45;cursor:default}
+.result{background:var(--card);border-radius:18px;padding:22px;text-align:center;margin-bottom:16px;box-shadow:0 8px 22px #0003}label.ok{box-shadow:0 0 14px 2px var(--ok)}label.no{box-shadow:0 0 14px 2px var(--no)}
+.score{font-size:2.6rem;margin:0}button:disabled{opacity:.45;cursor:default}
 </style></head><body><main id="app"></main>
 <script>
 const D={};
@@ -207,14 +208,16 @@ function parse(s){return D[s].split(/^#\n?/m).filter(Boolean).flatMap(g=>{const 
 function exam(s){
  app.textContent='';document.body.style.setProperty('--acc',C[Object.keys(D).indexOf(s)]);btn('Back to subjects',menu);el('h1',s);
  const bar=el('div','');bar.className='bar';const txt=el('span','0 of 50 answered',bar),fill=el('i','',el('div','',bar));
- app.onchange=()=>{const n=app.querySelectorAll('input:checked').length;go.disabled=false;txt.textContent=n+' of 50 answered';fill.style.width=n*2+'%'};
+ app.onchange=e=>{const q=qs.find(q=>q.opts.some(x=>x.r===e.target));
+  q.opts.forEach(x=>{x.r.disabled=true;if(x.o===q.a){x.l.className='ok';x.l.append(' ✓')}else if(x.r.checked){x.l.className='no';x.l.append(' ✗')}});
+  const n=app.querySelectorAll('input:checked').length;go.disabled=false;txt.textContent=n+' of 50 answered';fill.style.width=n*2+'%'};
  const qs=mix(parse(s)).map((q,i)=>{const f=el('fieldset','');el('legend',(i+1)+'. '+q.q,f);
   q.opts=mix([q.a,...q.w]).map(o=>{const l=el('label','',f),r=document.createElement('input');r.type='radio';r.name='q'+i;l.append(r);el('span',o,l);return{o,l,r}});q.f=f;return q});
  let cur=0;qs.forEach((q,i)=>q.f.hidden=i>0);
  const go=btn('Next question',()=>{
   if(cur<qs.length-1){qs[cur].f.hidden=true;qs[++cur].f.hidden=false;go.disabled=true;if(cur===qs.length-1)go.textContent='Finish and show score';scrollTo(0,0);return}
   qs.forEach(q=>q.f.hidden=false);
-  let n=0;qs.forEach(q=>q.opts.forEach(x=>{x.r.disabled=true;if(x.o===q.a){x.l.className='ok';x.l.append(' ✓');if(x.r.checked)n++}else if(x.r.checked){x.l.className='no';x.l.append(' ✗')}}));
+  const n=qs.filter(q=>q.opts.some(x=>x.r.checked&&x.o===q.a)).length;
   go.remove();
   const box=el('div','');box.className='result';app.insertBefore(box,qs[0].f.parentNode.querySelector('fieldset'));
   el('p',n+' / '+qs.length+' ('+Math.round(n/qs.length*100)+'%)',box).className='score';
