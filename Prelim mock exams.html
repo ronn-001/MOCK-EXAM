@@ -1,0 +1,225 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Prelim mock exams</title>
+<meta name="claude:search" content="Multiple-choice mock exams for ITMATH101 statistics, NET102 networking and ITE2 Java. Pick a subject, answer 50 shuffled questions, see your score and retry.">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef2f8;--card:#fff;--ink:#14213d;--line:#b8c4da;--acc:#2447b3;--ok:#146c43;--no:#b3261e;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1626;--card:#19233a;--ink:#e8edf8;--line:#3a496b;--acc:#8aa8ff;--ok:#6fd3a0;--no:#ff938a}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1626;--card:#19233a;--ink:#e8edf8;--line:#3a496b;--acc:#8aa8ff;--ok:#6fd3a0;--no:#ff938a}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif}
+main{max-width:680px;margin:auto;padding:20px 16px}
+button{font:inherit;cursor:pointer;padding:12px 18px;border:2px solid var(--acc);border-radius:8px;background:var(--card);color:var(--ink);margin:0 8px 10px 0}
+.menu button{display:block;width:100%;text-align:left}
+fieldset{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:0 0 14px;padding:14px;min-width:0}
+legend{float:left;width:100%;font-weight:700;margin-bottom:8px;padding:0}
+label{display:flex;gap:10px;clear:both;padding:7px 6px;border-radius:6px;overflow-wrap:anywhere}
+.ok{color:var(--ok);font-weight:700}.no{color:var(--no);text-decoration:line-through}
+.score{font-size:2rem;font-weight:700}
+body{background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:22px 22px}
+h1{line-height:1.2;margin:12px 0}
+.hero{background:linear-gradient(135deg,#1b2a6b,#5b3fd1);color:#fff;padding:28px 22px;border-radius:18px;margin-bottom:18px;box-shadow:0 10px 24px #1b2a6b40}.hero h1{margin:0;font-size:2.1rem}.hero p{margin:8px 0 0}
+.menu button{display:flex;gap:16px;align-items:center;border:0;border-left:10px solid var(--c);border-radius:14px;padding:18px;margin-bottom:14px;box-shadow:0 4px 14px #0002}.menu button:hover{transform:translateY(-2px)}
+.ico{font-size:2rem}.menu strong,.menu small{display:block}.menu strong{font-size:1.15rem}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:2;background:var(--card);border-radius:12px;padding:10px 14px;margin-bottom:16px;box-shadow:0 4px 14px #0002}.bar div{height:8px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .2s}
+fieldset{border:0;border-top:5px solid var(--acc);border-radius:14px;padding:16px;box-shadow:0 4px 14px #0001}
+label{border:2px solid var(--line);margin-top:8px;padding:10px 12px;border-radius:10px;cursor:pointer}label:hover,label:has(:checked){border-color:var(--acc);background:color-mix(in srgb,var(--acc) 14%,transparent)}input{accent-color:var(--acc)}
+label.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 16%,transparent)}label.no{border-color:var(--no);background:color-mix(in srgb,var(--no) 14%,transparent)}
+main>button:not(:first-child),.result button{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+.result{background:var(--card);border-radius:18px;padding:22px;text-align:center;margin-bottom:16px;box-shadow:0 8px 22px #0003}.score{font-size:2.6rem;margin:0}button:disabled{opacity:.45;cursor:default}
+</style></head><body><main id="app"></main>
+<script>
+const D={};
+D["ITMATH101 Applied Statistics"]=`#
+Primary purpose of statistics~Collect, organize, analyze and interpret data~Only collect and store data~Guarantee future outcomes~Replace decision makers
+The entire group of individuals or observations being studied~Population
+A subset of a population selected for a study~Sample
+Using sample results to estimate characteristics of a larger group~Inferential statistics
+An IT example of descriptive statistics~Summarizing the average processing time of 30 computers~Predicting next year's failure rate from a sample~Estimating all users' opinions from 50 users~Testing a claim about all servers
+Recording connection latency periodically to track trends demonstrates~Network performance monitoring
+Analyzing login records for unusual access patterns demonstrates~Cybersecurity threat detection
+Why is sampling appropriate?~A smaller group representing the population can be studied~It includes every member of the population~It removes all error~It needs no analysis
+To tell if a new database system improved performance, a researcher should~Compare retrieval times before and after implementation~Measure only after implementation~Ask the vendor~Compare the prices of both systems
+How can statistics best support an IT manager's project decision?~Analyze costs, performance indicators and user satisfaction~Rely on intuition~Look at costs only~Copy a competitor
+#
+Level of measurement with categories and no ranking~Nominal
+Data arranged by rank or order is at which level?~Ordinal
+Level of Celsius temperature~Interval
+Level with equal intervals and an absolute zero~Ratio
+#
+Classifying operating systems as Windows, Linux and macOS uses which level?~Nominal~Ordinal~Interval~Ratio
+Number of malfunctioning computers each day~Discrete quantitative variable~Continuous quantitative variable~Qualitative nominal variable~Qualitative ordinal variable
+Qualitative data consists of~Categories, characteristics or descriptions~Only countable numbers~Only measurements~Only ratios
+Internet download speed in Mbps~Continuous quantitative variable~Discrete quantitative variable~Qualitative nominal variable~Qualitative ordinal variable
+Scales for gender, satisfaction ranking, Celsius temperature, file size in bytes~Nominal, ordinal, interval, ratio~Ordinal, nominal, ratio, interval~Nominal, interval, ordinal, ratio~Ratio, interval, ordinal, nominal
+For accurate analysis, an IT company should~Assign measurement scales based on variable characteristics~Treat all data as nominal~Treat all data as ratio~Skip classification
+Primary purpose of data organization~Arrange information systematically for understanding and analysis~Delete unusual values~Hide raw data~Increase the sample size
+Number of times a value occurs in a dataset~Frequency~Range~Midpoint~Variance
+A histogram shows~Frequency distribution of grouped numerical data with adjacent bars~Parts of a whole as slices~Relationship of two variables as points~Unordered categories with separated bars
+12 of 40 students use Windows. Percentage frequency?~30%~12%~28%~40%
+In a stem-and-leaf plot, the stem is~The leading digit or digits~The last digit~The frequency~The median
+#
+Best graph to check if CPU usage is associated with processing time~Scatter plot
+Best graph for percentage distribution of operating systems~Pie chart
+Best graphs for latency distribution and outliers~Histogram and box plot
+Best graphs for OS user counts, percentages and CPU-processing relationship~Bar graph, pie chart and scatter plot
+#
+A response-time histogram peaks at 30–39 ms. This means~That interval has the highest frequency~The mean is exactly 39 ms~Every response is 30–39 ms~That interval has the lowest frequency
+#
+Sum of all observations divided by the count~Mean~Median~Mode~Weighted mean
+Measure to use when criteria differ in importance~Weighted mean~Mode~Median~Range
+Mean of 4, 6, 8, 10, 12 seconds~8 seconds~6 seconds~10 seconds~40 seconds
+Median of 5, 8, 6, 10, 12, 9, 15 seconds~9 seconds~8 seconds~10 seconds~12 seconds
+Mode of 3, 4, 5, 4, 6, 4, 7, 5, 4~4~3~5~7
+Midpoint of class interval 20–29~24.5~25~24~29.5
+Estimated mean of the response-time distribution in your notes~32.5 ms~30 ms~35 ms~40 ms
+Median class of the frequency distribution in your notes~30–40~10–20~20–30~40–50
+Why prefer the median when there is an outlier like 48?~The outlier raises the mean but affects the median less~The median uses the sum of all values~The mean ignores outliers~The median is always larger
+In a symmetrical unimodal distribution~Mean = Median = Mode~Mean > Median > Mode~Mean < Median < Mode~Mean = Mode > Median
+Purpose of measures of dispersion~Describe how spread out the values are~Find the middle value~Find the most frequent value~Classify data
+A low standard deviation means~Values are close to the mean~Values are widely spread~The mean is low~The sample is small
+Variance measures~The average squared deviation from the mean~The middle value~Maximum minus minimum~The most frequent value
+Range of 12, 15, 18, 20, 25 ms~13 ms~12 ms~18 ms~25 ms
+Population standard deviation of 10, 10, 10, 10, 10~0~1~10~50
+Mean 50 ms, SD 5 ms. Coefficient of variation?~10%~5%~45%~55%
+How are variance and standard deviation related?~Variance is the square of standard deviation~Variance is the square root of standard deviation~They are always equal~Variance is twice the standard deviation
+Same mean, but Server A has a lower SD. Which is more consistent?~Server A~Server B~Both equally~Cannot be told
+Which varies more: A (20 to 24) or B (10 to 33)?~Dataset B~Dataset A~Both equally~Neither varies
+To find the most stable internet connection, compare~Standard deviations or coefficients of variation~Means only~Highest speeds only~Modes only`;
+D["NET102 Networking 2"]=`#
+Connects devices in a LAN and forwards packets between them~Switch~Router~Modem~Network cable
+Connects a network to the Internet~Router~Switch~Modem~Network cable
+Connects directly to the ISP line~Modem~Switch~Router~Network cable
+Directs packets between different networks such as LAN and Internet~Router~Switch~Modem~Network cable
+Two devices needed to access the Internet and connect local devices~Modem and router~Switch and cable~Hub and switch~Switch and modem
+Function of a network cable~Transmits data between devices~Assigns IP addresses~Encrypts data~Stores files
+Company that provides your Internet connection~ISP~IP~FTP~VoIP
+#
+All devices connect to a single central cable~Bus
+Each device connects to two others in a circle~Ring
+Combination of two or more topologies~Hybrid
+Hierarchy with a central root node and branches~Tree
+Needs the most cabling and costs the most to install~Mesh
+Most affected if the main cable fails~Bus~Mesh~Star~Hybrid
+#
+Operates within 10 meters using technologies like Bluetooth~PAN~LAN~MAN~WAN
+Uses routers, public links and satellites over long distances~WAN~LAN~MAN~PAN
+Connects multiple LANs across a city~MAN~LAN~WAN~PAN
+Usually the most secure network by default~PAN~WAN~MAN~LAN
+#
+A defining characteristic of a PAN~Operates within a few meters~Spans a whole city~Uses satellites~Connects several countries
+Inventor of the first wearable PAN~Thomas Zimmerman~Tim Berners-Lee~Vint Cerf~Robert Metcalfe
+PAN stands for~Personal Area Network~Public Access Network~Private Area Node~Peripheral Access Node
+#
+Transfers files without encryption by default~FTP
+Retrieves email while keeping it on the server~IMAP~POP3~SMTP~FTP
+Ensures delivery using acknowledgments and retransmissions~TCP
+Security protocol behind HTTPS~SSL/TLS
+Designed for real-time voice and video over the Internet~VoIP
+Sends email between mail servers~SMTP
+Connection-oriented transport protocol~TCP~UDP~IP~ICMP
+Encrypted transmission of web pages~HTTPS~VoIP~FTP~SMTP
+Used by voice calling apps like Zoom and Messenger~VoIP
+Shares routes dynamically within an Autonomous System~OSPF
+Network-layer protocol that determines best path selection~IP
+Reports network errors and diagnostics~ICMP
+#
+Number of layers in the OSI model~7~4~5~6
+#
+OSI layer for routing and IP addressing~Network
+OSI layer where switches mainly operate~Data Link
+OSI layer for encryption and compression~Presentation
+OSI layer for reliable transmission and segmentation~Transport
+TCP/IP layer that merges OSI Application, Presentation and Session~Application
+#
+TCP/IP layer for IP addressing and routing (as named in your notes)~Network~Application~Transport~Data Link
+OSI layer that converts data into a format the application layer understands~Presentation~Session~Transport~Network
+#
+Steps down PSU voltage into stable CPU voltage~VRM
+Routes data and manages I/O between CPU, storage and slots~Chipset
+Stores startup firmware and initializes hardware at boot~BIOS / UEFI chip
+Keeps the clock and BIOS settings when unplugged~CMOS battery (CR2032)
+Embedded PCB pathways carrying signals and power~Circuit traces
+#
+Supplies dedicated power from the PSU to the CPU~8-pin (4+4) EPS connector
+Mounts compact NVMe SSDs on the motherboard~M.2 slot
+Connects case buttons and LEDs to the motherboard~Front panel header
+Connects 2.5-inch SSDs and 3.5-inch drives by data cable~SATA port
+Typically holds a dedicated graphics card~PCIe x16 slot`;
+D["ITE2 Advanced Java OOP"]=`#
+Lets Java programs run on any compatible platform~Java Virtual Machine (JVM)~Java Development Kit (JDK)~Java compiler (javac)~Source code editor
+Provides the tools needed to develop Java applications~Java Development Kit (JDK)~Java Runtime Environment (JRE)~Java Virtual Machine (JVM)~Bytecode
+With only the JRE installed, a student can~Execute compiled Java applications~Compile source files~Develop with all JDK tools~Edit bytecode
+Command that compiles Hello.java~javac Hello.java~java Hello.java~java Hello~compile Hello.java
+Purpose of main()~Starting point of program execution~Ends the program~Declares all variables~Imports packages
+Which is a primitive data type?~boolean~String~Array~Scanner
+Correct integer declaration with value 25~int age = 25;~integer age = 25;~int 25 = age;~age int = 25;
+How do primitive and non-primitive types differ?~Primitives store simple values; non-primitives can store objects~Primitives store objects only~There is no difference~Non-primitives store only numbers
+Casting the double 9.8 to int gives~9~10~9.8~8
+Follows Java variable naming conventions~studentName~StudentName~student name~2student
+Operator for the remainder after division~%~/~*~#
+Result of 10 + 4 * 2~18~28~24~16
+Operator that checks equality~==~=~!=~===
+Returns true only when both operands are true~&&~||~!~^
+Increases count by 5~count += 5;~count =+ 5;~count + 5;~count ++ 5;
+int x = 5; System.out.println(++x); shows~6~5~4~7
+Why does operator precedence matter?~It determines the order of evaluation~It sets variable types~It names variables~It controls memory size
+Best structure for choosing among several fixed options~switch statement~for loop~do-while loop~array
+Loop that runs its body at least once~do-while~while~for~for-each
+Purpose of break in a loop~Terminates the loop immediately~Skips to the next iteration~Restarts the loop~Pauses the loop
+Best structure to print 1 to 100~for loop~switch~if-else~if
+Primary purpose of nested loops~Repeat one loop inside another~Run two loops one after another~Stop a loop~Declare arrays
+Declares an integer array for five elements~int[] numbers = new int[5];~int numbers = new int[5];~int[] numbers = int[5];~array int numbers[5];
+int[] scores = {90, 85, 88, 92}; which gives 88?~scores[2]~scores[3]~scores[1]~scores(2)
+Best structure for a seating chart by row and column~Two-dimensional array~One-dimensional array~String~boolean variable
+Initializes an array with five integers~int[] numbers = {1, 2, 3, 4, 5};~int numbers = {1, 2, 3, 4, 5};~int[] numbers = (1, 2, 3, 4, 5);~int[5] numbers = {1, 2, 3, 4, 5};
+A two-dimensional array stores values in~Rows and columns~A single row only~Key-value pairs~A single variable
+Accessing an index beyond the valid range causes~ArrayIndexOutOfBoundsException~NullPointerException~ArithmeticException~A compile warning only
+Locating a specific value in an array is~Searching~Sorting~Declaring~Casting
+Best use of an array~Storing multiple quiz scores of a student~Storing one constant~Storing a single name~Choosing between two options
+int x = 8, y = 3; System.out.println(x % y); shows~2~2.67~5~3
+Best statement for pass or fail from one condition~if-else~switch~for~do-while
+Skips the rest of this iteration and proceeds to the next~continue~break~return~skip
+Correct statement about return~It exits a method and may return a value~It only restarts a method~It must always return a number~It only ends loops
+Which is a valid identifier?~student_ID~2ndStudent~student-ID~class
+Which expression is true?~9 >= 9~9 > 9~9 != 9~9 < 9
+Component that executes bytecode~JVM~JDK~javac~IDE
+Sequence for running a Java application~Write → Compile → Execute~Compile → Write → Execute~Write → Execute → Compile~Execute → Compile → Write
+Declares a constant~final double PI = 3.1416;~const double PI = 3.1416;~double PI = 3.1416;~constant PI = 3.1416;
+Type casting is~Converting one data type into another~Declaring a constant~Repeating a statement~Comparing values
+Best loop to process exactly 20 records~for~while~do-while~for-each on an empty list
+int[] num = {4, 7, 9}; num.length is~3~2~9~20
+Lets one program run on Windows, Linux and macOS without recompiling~Platform independence through the JVM~Operator precedence~Type casting~Array indexing
+Highest precedence operator in 5 + 2 * 3~*~+~=~They are equal
+Best solution for a 1 to 10 multiplication table~A nested loop~A switch~An if-else~A single variable
+JDK versus JRE~JDK includes the JRE and development tools~JRE includes the JDK~They are identical~JDK only runs programs
+Accesses the first element of grades~grades[0]~grades[1]~grades(0)~grades.first
+Efficient way to store 40 students' grades~One one-dimensional array~40 separate variables~One int variable~A switch statement
+Correct statement about Java variables~They must be declared before use~They never need a type~They can be used before declaration~They are always constants
+Concept needed to decide Passed or Failed~Conditional statements~Arrays~Type casting~Nested loops`;
+const app=document.getElementById('app');
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const el=(t,x,p=app)=>{const e=document.createElement(t);e.textContent=x;p.append(e);return e};
+const btn=(x,f,p=app)=>{const b=el('button',x,p);b.type='button';b.onclick=f;return b};
+const C=['#6d4aff','#0f7c72','#b84d06'],I=['📊','🌐','☕'];
+function menu(){app.textContent='';app.onchange=null;const h=el('div','');h.className='hero';el('h1','Prelim mock exams',h);el('p','Pick a subject. 50 questions, reshuffled every try.',h);const m=el('div','');m.className='menu';Object.keys(D).forEach((s,i)=>{const b=btn('',()=>exam(s),m);b.style.setProperty('--c',C[i]);el('span',I[i],b).className='ico';const t=el('span','',b),[code,...n]=s.split(' ');el('strong',n.join(' '),t);el('small',code+', 50 items',t)});scrollTo(0,0)}
+function parse(s){return D[s].split(/^#\n?/m).filter(Boolean).flatMap(g=>{const r=g.trim().split('\n').map(l=>l.split('~'));return r.map(([q,a,...w])=>({q,a,w:w.length?w:mix([...new Set(r.filter(x=>x.length<3).map(x=>x[1]).filter(x=>x!==a))]).slice(0,3)}))})}
+function exam(s){
+ app.textContent='';document.body.style.setProperty('--acc',C[Object.keys(D).indexOf(s)]);btn('Back to subjects',menu);el('h1',s);
+ const bar=el('div','');bar.className='bar';const txt=el('span','0 of 50 answered',bar),fill=el('i','',el('div','',bar));
+ app.onchange=()=>{const n=app.querySelectorAll('input:checked').length;go.disabled=false;txt.textContent=n+' of 50 answered';fill.style.width=n*2+'%'};
+ const qs=mix(parse(s)).map((q,i)=>{const f=el('fieldset','');el('legend',(i+1)+'. '+q.q,f);
+  q.opts=mix([q.a,...q.w]).map(o=>{const l=el('label','',f),r=document.createElement('input');r.type='radio';r.name='q'+i;l.append(r);el('span',o,l);return{o,l,r}});q.f=f;return q});
+ let cur=0;qs.forEach((q,i)=>q.f.hidden=i>0);
+ const go=btn('Next question',()=>{
+  if(cur<qs.length-1){qs[cur].f.hidden=true;qs[++cur].f.hidden=false;go.disabled=true;if(cur===qs.length-1)go.textContent='Finish and show score';scrollTo(0,0);return}
+  qs.forEach(q=>q.f.hidden=false);
+  let n=0;qs.forEach(q=>q.opts.forEach(x=>{x.r.disabled=true;if(x.o===q.a){x.l.className='ok';x.l.append(' ✓');if(x.r.checked)n++}else if(x.r.checked){x.l.className='no';x.l.append(' ✗')}}));
+  go.remove();
+  const box=el('div','');box.className='result';app.insertBefore(box,qs[0].f.parentNode.querySelector('fieldset'));
+  el('p',n+' / '+qs.length+' ('+Math.round(n/qs.length*100)+'%)',box).className='score';
+  el('p','Correct answers are marked below.',box);btn('Retry with new order',()=>exam(s),box);
+  btn('Retry with new order',()=>exam(s));btn('Back to subjects',menu);scrollTo(0,0)});go.disabled=true;
+ scrollTo(0,0)}
+menu();
+</script></body></html>
